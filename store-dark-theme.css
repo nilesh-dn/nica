@@ -1,0 +1,524 @@
+/* ============================================================
+   NiCa Collection – Vendor Store Page: Dark Theme
+   Colors: #000000 | #242424 | #ffffff | #c3a36a (accent)
+   Scope: Dokan store page + global header/footer
+   ============================================================ */
+
+:root {
+  --nica-bg-main:      #242424;
+  --nica-bg-dark:      #000000;
+  --nica-bg-card:      #2a2a2a;
+  --nica-bg-elevated:  #313131;
+  --nica-text:         #ffffff;
+  --nica-text-muted:   rgba(255, 255, 255, 0.6);
+  --nica-accent:       #c3a36a;
+  --nica-accent-hover: #d4b47b;
+  --nica-accent-dim:   rgba(195, 163, 106, 0.15);
+  --nica-border:       rgba(195, 163, 106, 0.2);
+  --nica-border-solid: rgba(255, 255, 255, 0.08);
+}
+
+/* ============================================================
+   GLOBAL
+   ============================================================ */
+
+body {
+  background-color: var(--nica-bg-main) !important;
+  color: var(--nica-text) !important;
+}
+
+a {
+  color: var(--nica-accent);
+}
+
+a:hover {
+  color: var(--nica-accent-hover);
+}
+
+h1, h2, h3, h4, h5, h6 {
+  color: var(--nica-text) !important;
+}
+
+p {
+  color: var(--nica-text-muted);
+}
+
+/* ============================================================
+   SITE HEADER & NAVIGATION
+   ============================================================ */
+
+header,
+.site-header,
+.elementor-location-header,
+.elementor-location-header .e-con,
+.elementor-location-header > .elementor-section,
+[data-elementor-type="header"] {
+  background-color: var(--nica-bg-dark) !important;
+  border-bottom: 1px solid var(--nica-border) !important;
+}
+
+/* Nav links */
+.site-header a,
+.elementor-location-header a,
+[data-elementor-type="header"] a,
+[data-elementor-type="header"] .elementor-nav-menu a {
+  color: var(--nica-text) !important;
+}
+
+.site-header a:hover,
+.elementor-location-header a:hover,
+[data-elementor-type="header"] a:hover,
+[data-elementor-type="header"] .elementor-nav-menu a:hover {
+  color: var(--nica-accent) !important;
+}
+
+/* Active/current nav item */
+[data-elementor-type="header"] .elementor-nav-menu .current-menu-item > a,
+[data-elementor-type="header"] .elementor-nav-menu .current-menu-ancestor > a {
+  color: var(--nica-accent) !important;
+}
+
+/* Cart */
+.elementor-location-header .elementor-menu-cart__toggle,
+.elementor-location-header .elementor-menu-cart__toggle_button {
+  color: var(--nica-text) !important;
+}
+
+/* ============================================================
+   BREADCRUMBS
+   ============================================================ */
+
+.dokan-breadcrumb-area,
+.dokan-breadcrumbs,
+.woocommerce-breadcrumb {
+  background-color: var(--nica-bg-dark) !important;
+  border-bottom: 1px solid var(--nica-border-solid) !important;
+  padding: 12px 20px !important;
+}
+
+.dokan-breadcrumbs,
+.woocommerce-breadcrumb,
+.woocommerce-breadcrumb a {
+  color: var(--nica-text-muted) !important;
+}
+
+.dokan-breadcrumbs a:hover,
+.woocommerce-breadcrumb a:hover {
+  color: var(--nica-accent) !important;
+}
+
+/* ============================================================
+   DOKAN STORE HEADER  (banner + avatar + vendor info)
+   ============================================================ */
+
+.dokan-single-store .dokan-store-header,
+.dokan-store-header {
+  background-color: var(--nica-bg-dark) !important;
+  border-bottom: 2px solid var(--nica-accent) !important;
+}
+
+/* Banner overlay for readability */
+.dokan-store-banner {
+  position: relative;
+}
+
+.dokan-store-banner::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to bottom, rgba(0,0,0,0.3) 0%, rgba(0,0,0,0.65) 100%);
+  pointer-events: none;
+}
+
+.dokan-store-banner img {
+  display: block;
+  width: 100%;
+}
+
+/* Avatar */
+.dokan-store-avatar img {
+  border: 3px solid var(--nica-accent) !important;
+  border-radius: 50% !important;
+  box-shadow: 0 0 0 3px var(--nica-bg-dark), 0 0 0 5px var(--nica-accent) !important;
+}
+
+/* Vendor info area */
+.dokan-profile-info-summary,
+.dokan-profile-info,
+.dokan-store-info,
+.dokan-info-summary {
+  background-color: var(--nica-bg-dark) !important;
+  color: var(--nica-text) !important;
+}
+
+/* Vendor name */
+.dokan-single-store h1,
+.dokan-profile-info h1,
+.dokan-profile-info h2,
+.dokan-store-name {
+  color: var(--nica-text) !important;
+  letter-spacing: 0.5px;
+}
+
+/* Info list items (location, phone, email) */
+.dokan-profile-info ul,
+.dokan-profile-info li,
+.dokan-info-summary li {
+  color: var(--nica-text-muted) !important;
+}
+
+.dokan-profile-info li a,
+.dokan-info-summary li a {
+  color: var(--nica-accent) !important;
+}
+
+.dokan-profile-info li a:hover,
+.dokan-info-summary li a:hover {
+  color: var(--nica-accent-hover) !important;
+}
+
+/* Rating */
+.dokan-rating,
+.dokan-no-rating {
+  color: var(--nica-text-muted) !important;
+}
+
+.dokan-rating .star-rating span,
+.star-rating::before,
+.star-rating span::before {
+  color: var(--nica-accent) !important;
+}
+
+/* ============================================================
+   STORE TABS  (Products | Reviews | etc.)
+   ============================================================ */
+
+.dokan-store-tabs,
+.dokan-single-store .dokan-store-tabs {
+  background-color: var(--nica-bg-dark) !important;
+  border-bottom: 1px solid var(--nica-border) !important;
+}
+
+.dokan-store-tabs ul.nav,
+.dokan-store-tabs ul {
+  background-color: transparent !important;
+  border: none !important;
+  margin: 0 !important;
+}
+
+.dokan-store-tabs ul li a,
+.dokan-store-tabs .nav li a {
+  color: var(--nica-text-muted) !important;
+  background-color: transparent !important;
+  border: none !important;
+  border-bottom: 3px solid transparent !important;
+  border-radius: 0 !important;
+  padding: 14px 20px !important;
+  font-weight: 500;
+  letter-spacing: 0.3px;
+  transition: color 0.2s ease, border-color 0.2s ease;
+}
+
+.dokan-store-tabs ul li a:hover,
+.dokan-store-tabs .nav li a:hover {
+  color: var(--nica-accent) !important;
+  background-color: transparent !important;
+}
+
+.dokan-store-tabs ul li.active a,
+.dokan-store-tabs .nav li.active a,
+.dokan-store-tabs ul li.current a {
+  color: var(--nica-accent) !important;
+  border-bottom-color: var(--nica-accent) !important;
+  background-color: transparent !important;
+}
+
+/* ============================================================
+   STORE CONTENT WRAPPER
+   ============================================================ */
+
+.dokan-single-store-wrapper,
+.dokan-store-products-content,
+.dokan-content,
+.dokan-product-listing-area,
+.dokan-single-store .dokan-product-listing {
+  background-color: var(--nica-bg-main) !important;
+}
+
+/* ============================================================
+   PRODUCT SORTING & RESULT COUNT
+   ============================================================ */
+
+.dokan-product-sorting-wrapper,
+.dokan-sorting-wrapper {
+  background-color: var(--nica-bg-card) !important;
+  border: 1px solid var(--nica-border-solid) !important;
+  border-radius: 6px !important;
+  padding: 10px 14px !important;
+  margin-bottom: 20px !important;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.woocommerce-result-count {
+  color: var(--nica-text-muted) !important;
+  font-size: 0.875rem;
+}
+
+.woocommerce-ordering select,
+.dokan-product-sorting-wrapper select {
+  background-color: var(--nica-bg-elevated) !important;
+  color: var(--nica-text) !important;
+  border: 1px solid var(--nica-border) !important;
+  border-radius: 4px !important;
+  padding: 7px 12px !important;
+  outline: none !important;
+  cursor: pointer;
+  transition: border-color 0.2s ease;
+}
+
+.woocommerce-ordering select:focus,
+.dokan-product-sorting-wrapper select:focus {
+  border-color: var(--nica-accent) !important;
+  box-shadow: 0 0 0 2px var(--nica-accent-dim) !important;
+}
+
+/* ============================================================
+   PRODUCT GRID & CARDS
+   ============================================================ */
+
+.woocommerce ul.products {
+  background-color: transparent !important;
+}
+
+.woocommerce ul.products li.product,
+.wc-block-grid__product {
+  background-color: var(--nica-bg-card) !important;
+  border: 1px solid var(--nica-border-solid) !important;
+  border-radius: 10px !important;
+  overflow: hidden !important;
+  transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease !important;
+}
+
+.woocommerce ul.products li.product:hover,
+.wc-block-grid__product:hover {
+  border-color: var(--nica-accent) !important;
+  transform: translateY(-4px) !important;
+  box-shadow: 0 10px 30px rgba(195, 163, 106, 0.15) !important;
+}
+
+/* Product title */
+.woocommerce ul.products li.product .woocommerce-loop-product__title,
+.woocommerce ul.products li.product h2,
+.woocommerce ul.products li.product h3 {
+  color: var(--nica-text) !important;
+}
+
+/* Product price */
+.woocommerce ul.products li.product .price,
+.woocommerce ul.products li.product .woocommerce-Price-amount,
+.woocommerce ul.products li.product .woocommerce-Price-amount bdi {
+  color: var(--nica-accent) !important;
+  font-weight: 600;
+}
+
+.woocommerce ul.products li.product .price del,
+.woocommerce ul.products li.product .price del .woocommerce-Price-amount {
+  color: var(--nica-text-muted) !important;
+  opacity: 0.5;
+}
+
+/* Add to cart / product buttons */
+.woocommerce ul.products li.product .button,
+.woocommerce ul.products li.product a.button,
+.woocommerce ul.products li.product .add_to_cart_button,
+.woocommerce ul.products li.product .product_type_simple {
+  background-color: var(--nica-accent) !important;
+  color: var(--nica-bg-dark) !important;
+  border: none !important;
+  border-radius: 5px !important;
+  font-weight: 700 !important;
+  letter-spacing: 0.5px !important;
+  transition: background-color 0.2s ease, transform 0.15s ease !important;
+}
+
+.woocommerce ul.products li.product .button:hover,
+.woocommerce ul.products li.product a.button:hover {
+  background-color: var(--nica-accent-hover) !important;
+  transform: translateY(-1px) !important;
+}
+
+/* Elementor product cards (shop page widget) */
+.elementor-widget-woocommerce-products .woocommerce ul.products li.product,
+.elementor-widget-wc-archive-products .woocommerce ul.products li.product {
+  background-color: var(--nica-bg-card) !important;
+}
+
+/* ============================================================
+   "NO PRODUCTS" / EMPTY STATE MESSAGES
+   ============================================================ */
+
+.dokan-no-product-message,
+.woocommerce-info,
+.woocommerce .woocommerce-no-products-found,
+p.woocommerce-info,
+.dokan-alert,
+.dokan-error {
+  background-color: var(--nica-bg-card) !important;
+  color: var(--nica-text-muted) !important;
+  border: none !important;
+  border-left: 3px solid var(--nica-accent) !important;
+  border-radius: 6px !important;
+  padding: 16px 20px !important;
+}
+
+.woocommerce-info::before {
+  color: var(--nica-accent) !important;
+}
+
+/* ============================================================
+   DOKAN BUTTONS
+   ============================================================ */
+
+.dokan-btn-theme,
+.dokan-btn.btn-default,
+.dokan-btn.btn-primary,
+.dokan-btn-success {
+  background-color: var(--nica-accent) !important;
+  color: var(--nica-bg-dark) !important;
+  border-color: var(--nica-accent) !important;
+  font-weight: 700 !important;
+  transition: background-color 0.2s ease, border-color 0.2s ease !important;
+}
+
+.dokan-btn-theme:hover,
+.dokan-btn.btn-default:hover,
+.dokan-btn.btn-primary:hover {
+  background-color: var(--nica-accent-hover) !important;
+  border-color: var(--nica-accent-hover) !important;
+  color: var(--nica-bg-dark) !important;
+}
+
+/* ============================================================
+   GLOBAL FORM ELEMENTS
+   ============================================================ */
+
+input[type="text"],
+input[type="email"],
+input[type="search"],
+input[type="tel"],
+input[type="password"],
+textarea,
+select {
+  background-color: var(--nica-bg-card) !important;
+  color: var(--nica-text) !important;
+  border: 1px solid var(--nica-border-solid) !important;
+  border-radius: 5px !important;
+}
+
+input[type="text"]:focus,
+input[type="email"]:focus,
+input[type="search"]:focus,
+textarea:focus,
+select:focus {
+  border-color: var(--nica-accent) !important;
+  outline: none !important;
+  box-shadow: 0 0 0 2px var(--nica-accent-dim) !important;
+}
+
+input::placeholder,
+textarea::placeholder {
+  color: var(--nica-text-muted) !important;
+}
+
+/* ============================================================
+   FOOTER
+   ============================================================ */
+
+footer,
+.site-footer,
+.elementor-location-footer,
+[data-elementor-type="footer"],
+[data-elementor-type="footer"] .e-con,
+[data-elementor-type="footer"] .elementor-section {
+  background-color: var(--nica-bg-dark) !important;
+  border-top: 1px solid var(--nica-border) !important;
+}
+
+/* Footer text */
+.elementor-location-footer p,
+[data-elementor-type="footer"] p {
+  color: var(--nica-text-muted) !important;
+}
+
+/* Footer headings */
+.elementor-location-footer h3,
+.elementor-location-footer h4,
+[data-elementor-type="footer"] h3,
+[data-elementor-type="footer"] h4 {
+  color: var(--nica-text) !important;
+}
+
+/* Footer links */
+.elementor-location-footer a,
+[data-elementor-type="footer"] a {
+  color: var(--nica-text-muted) !important;
+  transition: color 0.2s ease !important;
+}
+
+.elementor-location-footer a:hover,
+[data-elementor-type="footer"] a:hover {
+  color: var(--nica-accent) !important;
+}
+
+/* Footer social icons */
+.elementor-location-footer .elementor-icon,
+.elementor-location-footer .elementor-icon i,
+.elementor-location-footer .elementor-icon svg,
+[data-elementor-type="footer"] .elementor-icon,
+[data-elementor-type="footer"] .elementor-social-icons-wrapper a {
+  color: var(--nica-accent) !important;
+  fill: var(--nica-accent) !important;
+}
+
+.elementor-location-footer .elementor-icon:hover,
+[data-elementor-type="footer"] .elementor-icon:hover {
+  color: var(--nica-accent-hover) !important;
+  fill: var(--nica-accent-hover) !important;
+}
+
+/* Footer WhatsApp / CTA buttons */
+.elementor-location-footer .elementor-button,
+[data-elementor-type="footer"] .elementor-button {
+  background-color: var(--nica-accent) !important;
+  color: var(--nica-bg-dark) !important;
+  border: none !important;
+  font-weight: 700 !important;
+}
+
+.elementor-location-footer .elementor-button:hover,
+[data-elementor-type="footer"] .elementor-button:hover {
+  background-color: var(--nica-accent-hover) !important;
+}
+
+/* ============================================================
+   CUSTOM SCROLLBAR
+   ============================================================ */
+
+::-webkit-scrollbar {
+  width: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--nica-bg-dark);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--nica-accent);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--nica-accent-hover);
+}
