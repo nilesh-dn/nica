@@ -1,0 +1,27 @@
+{
+  "name": "nica",
+  "version": "1.0.0",
+  "description": "A general-purpose MCP server for file operations, HTTP fetch, and system info",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "nica": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsc --watch",
+    "prepare": "npm run build"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.30.0",
+    "zod": "^3.25.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.8.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
